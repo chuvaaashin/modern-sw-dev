@@ -1,0 +1,67 @@
+@mixin flex($direction: null, $gap: null, $align: null, $justify: null) {
+  display: flex;
+  flex-direction: $direction;
+  gap: $gap;
+  align-items: $align;
+  justify-content: $justify;
+}
+
+.header {
+  @include flex($align: center);
+
+  &__logo {
+    width: 10rem;
+    height: 10rem;
+  }
+
+  &__nav {
+    @include flex($justify: space-between);
+    width: 100%;
+    height: 2rem;
+    background: red;
+    padding: 0.5rem 1rem;
+  }
+
+  button {
+    background-color: inherit;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+
+  button:active {
+    transform: scale(0.95);
+  }
+}
+
+.banner {
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.main {
+  @include flex(column, 1rem);
+}
+
+.block {
+  @include flex($gap: 1rem);
+  width: 100%;
+  gap: 1rem;
+
+  &:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+
+  &__image {
+    flex: 1 1 50%;
+    min-width: 0;
+    height: auto;
+  }
+
+  &__text {
+    flex: 0 0 50%;
+  }
+}
+

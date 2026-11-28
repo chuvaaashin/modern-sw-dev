@@ -2,5 +2,8 @@
   "dependencies": {
     "bootstrap-icons": "^1.13.2",
     "sass": "^1.105.2"
+  },
+  "scripts": {
+    "sass": "sass --watch task5/src/style.scss task5/src/style.css"
   }
 }
