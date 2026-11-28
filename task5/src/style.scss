@@ -6,6 +6,8 @@
   justify-content: $justify;
 }
 
+$list-img-circle:"smm.png","email.png","ya-direct.png","seo.png","cross.png";
+
 .header {
   @include flex($align: center);
 
@@ -50,10 +52,6 @@
   width: 100%;
   gap: 1rem;
 
-  &:nth-child(even) {
-    flex-direction: row-reverse;
-  }
-
   &__image {
     flex: 1 1 50%;
     min-width: 0;
@@ -62,6 +60,32 @@
 
   &__text {
     flex: 0 0 50%;
+  }
+
+  @for $i from 1 to 5 {
+    &:nth-child(#{$i}) {
+      @if $i % 2 == 0 {
+        flex-direction: row-reverse;
+      }
+    }
+  }
+}
+
+$j:1;
+.circle-line {
+  @include flex($justify: space-around);
+
+  @each $i in $list-img-circle {
+    .circle#{$j} {
+      aspect-ratio: 1/1;
+      flex: 0 0 15vw;
+      background: url("../assets/" + $i) no-repeat;
+      background-size: cover;
+      border-radius: 150px;
+      border: 3px solid #0000CC;
+      box-shadow: 2px 2px 3px #66FFFF;
+    }
+    $j:$j+1;
   }
 }
 
