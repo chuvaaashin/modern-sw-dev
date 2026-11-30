@@ -1,9 +1,11 @@
 {
   "dependencies": {
+    "bootstrap": "4.6",
     "bootstrap-icons": "^1.13.2",
     "sass": "^1.105.2"
   },
   "scripts": {
-    "sass": "sass --watch task5/src/style.scss task5/src/style.css"
+    "sass": "sass --watch task5/src/style.scss task5/src/style.css",
+    "sass/task6": "sass --load-path=node_modules --quiet-deps --silence-deprecation=import,if-function,global-builtin,color-functions,abs-percent --watch task6/src/variable.sass task6/src/variable.css"
   }
 }

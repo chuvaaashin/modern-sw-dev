@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="../variable.css">
+  <title>Bootstrap Second Page</title>
+</head>
+
+<body class="bg-salmon">
+  <main class="p-3 d-flex flex-column align-items-center">
+    <div class="d-flex flex-row">
+      <div class="card mr-3" style="width: 18rem;">
+        <img src="../../assets/orange_cat.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Название карточки</h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+          <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#orderModal">Go somewhere</button>
+        </div>
+      </div>
+
+      <div class="card mr-3" style="width: 18rem;">
+        <img src="../../assets/gray_cat.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Название карточки</h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+          <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#orderModal">Go somewhere</button>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="../../assets/gray_cat_second.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Название карточки</h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+          <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#orderModal">Go somewhere</button>
+        </div>
+      </div>
+    </div>
+
+    <button
+        type="button"
+        class="btn btn-info w-25 mt-3"
+        onclick="window.location.href='../firstPage/index.html'"
+    >
+      Назад
+    </button>
+
+    <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="orderModalLabel">Modal title</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Закрыть">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+
+          <form>
+            <div class="modal-body">
+              <div class="form-group">
+                <label for="name">Email address</label>
+                <input type="text" class="form-control" id="name" required>
+                <span class="text-secondary small">We`ll never share your email with anyone else.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Password</label>
+                <input type="tel" class="form-control" id="phone" required>
+              </div>
+
+              <div class="d-flex flex-row mr-1 mb-1">
+                <input type="checkbox" aria-label="checkbox">
+                <span class="ml-1">Check me out</span>
+              </div>
+            </div>
+
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+              <button type="submit" class="btn btn-primary">Save changes</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
