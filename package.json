@@ -1,11 +1,21 @@
 {
   "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
     "bootstrap": "4.6",
     "bootstrap-icons": "^1.13.2",
-    "sass": "^1.105.2"
+    "lucide": "^1.93.0",
+    "lucide-react": "^1.93.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sass": "^1.105.2",
+    "tailwindcss": "^4.3.5"
   },
   "scripts": {
     "sass": "sass --watch task5/src/style.scss task5/src/style.css",
     "sass/task6": "sass --load-path=node_modules --quiet-deps --silence-deprecation=import,if-function,global-builtin,color-functions,abs-percent --watch task6/src/variable.sass task6/src/variable.css"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
   }
 }

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="1200" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Деревянный дом из бруса на холме среди сосен">
+<defs><linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFD0CF"></stop><stop offset="1" stop-color="#F1E8D4"></stop></linearGradient><linearGradient id="b2" x1="0" x2="1"><stop offset="0" stop-color="#C58E5C"></stop><stop offset="1" stop-color="#9C6B3F"></stop></linearGradient><filter id="g6"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="17"></feTurbulence><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .1 0"></feColorMatrix></filter></defs>
+<rect width="400" height="300" fill="url(#b1)"></rect>
+<circle cx="90" cy="70" r="26" fill="#F6EBC8"></circle>
+<path d="M0 190C90 150 200 170 400 140V300H0z" fill="#9FAE8B"></path>
+<path d="M0 220C120 190 260 215 400 185V300H0z" fill="#6F8660"></path>
+<g fill="#2A4A3A"><path d="M330 200l24-90l24 90z"></path><path d="M362 210l18-70l18 70z"></path><path d="M20 210l20-76l20 76z"></path><path d="M54 214l14-52l14 52z"></path></g>
+<path d="M110 232V150L200 100L290 150V232z" fill="url(#b2)"></path>
+<g stroke="#8A5A31" stroke-width="2"><path d="M110 164H290M110 178H290M110 192H290M110 206H290M110 220H290"></path></g>
+<path d="M96 154L200 92L304 154L296 160L200 104L104 160z" fill="#2B2118"></path>
+<path d="M200 104L290 150V160L200 112z" fill="#1A140E" opacity=".4"></path>
+<rect x="136" y="170" width="46" height="36" fill="#F5DE9C"></rect><path d="M159 170v36M136 188h46" stroke="#6B4A2A" stroke-width="3"></path>
+<rect x="226" y="176" width="30" height="56" fill="#3A281A"></rect>
+<rect x="262" y="170" width="20" height="30" fill="#F5DE9C" opacity=".9"></rect>
+<rect x="190" y="130" width="20" height="20" fill="#F5DE9C"></rect>
+<path d="M96 232H304V240H96z" fill="#6B5B3A"></path>
+<path d="M0 262C140 244 260 254 400 238V300H0z" fill="#3E5A47"></path>
+<rect width="400" height="300" filter="url(#g6)"></rect>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="1200" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Светлая студия с окном, ковриком для йоги и растением">
+<defs><linearGradient id="f1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7E6D6"></stop><stop offset="1" stop-color="#EBC9B4"></stop></linearGradient><filter id="g4"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="11"></feTurbulence><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .09 0"></feColorMatrix></filter></defs>
+<rect width="400" height="300" fill="url(#f1)"></rect>
+<path d="M60 240V100a64 64 0 0 1 128 0V240z" fill="#FFF8EC"></path>
+<path d="M68 240V102a56 56 0 0 1 112 0V240z" fill="#DCE7E4"></path>
+<path d="M124 46V240M68 130H180" stroke="#FFF8EC" stroke-width="4"></path>
+<rect y="240" width="400" height="60" fill="#D9B79F"></rect>
+<path d="M68 240H180L300 300H120z" fill="#FFF3E0" opacity=".6"></path>
+<ellipse cx="270" cy="268" rx="90" ry="14" fill="#8E5E4C" opacity=".25"></ellipse>
+<path d="M190 252L340 252L360 270L170 270z" fill="#9C6B5A"></path>
+<path d="M170 270H360V276H170z" fill="#7B4F41"></path>
+<rect x="236" y="236" width="58" height="16" rx="8" fill="#F0DEC8"></rect>
+<path d="M236 244H294" stroke="#D7C0A4"></path>
+<path d="M322 236h26l-3 20h-20z" fill="#B2704A"></path>
+<path d="M335 236C333 214 336 200 340 186M335 232c-14-6-20-20-18-32 14 4 22 18 18 32zM335 222c14-4 20-18 18-30-14 2-20 14-18 30z" fill="#4F6F58" stroke="#4F6F58" stroke-width="2"></path>
+<rect x="340" y="206" width="18" height="30" rx="8" fill="#E8EEEA" opacity="0"></rect>
+<rect width="400" height="300" filter="url(#g4)"></rect>
+</svg>

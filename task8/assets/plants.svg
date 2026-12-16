@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="1200" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Монстера в терракотовом горшке у стены">
+<defs><linearGradient id="p1" x1="0" x2="1"><stop offset="0" stop-color="#D98B63"></stop><stop offset="1" stop-color="#A3563A"></stop></linearGradient><filter id="g5"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="14"></feTurbulence><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .1 0"></feColorMatrix></filter>
+<path id="lf" d="M0 0C-26-8-38-40-18-62C-8-72 8-72 18-62C38-40 26-8 0 0z"></path></defs>
+<rect width="400" height="300" fill="#E6DFCD"></rect>
+<g fill="#CFC5AB" opacity=".7"><path d="M20 20C80 0 140 30 150 90C100 100 40 80 20 20z"></path><path d="M300 10C350 30 390 80 380 140C330 120 290 70 300 10z"></path></g>
+<rect y="248" width="400" height="52" fill="#C2B18C"></rect>
+<ellipse cx="205" cy="256" rx="74" ry="8" fill="#6B5B3A" opacity=".35"></ellipse>
+<g fill="#1F3D31"><path d="M200 200C196 150 190 120 160 96" stroke="#2A5240" stroke-width="5" fill="none"></path><path d="M200 200C204 150 214 112 244 80" stroke="#2A5240" stroke-width="5" fill="none"></path><path d="M200 200C200 150 200 110 198 60" stroke="#2A5240" stroke-width="5" fill="none"></path>
+<use href="#lf" transform="translate(160 98) rotate(-70) scale(1.15)"></use>
+<use href="#lf" transform="translate(246 82) rotate(60) scale(1.2)" fill="#2E5A47"></use>
+<use href="#lf" transform="translate(198 64) rotate(-8) scale(1.25)" fill="#3A6B55"></use>
+<use href="#lf" transform="translate(200 170) rotate(-105) scale(.85)" fill="#2E5A47"></use>
+<use href="#lf" transform="translate(200 176) rotate(108) scale(.8)"></use></g>
+<g stroke="#E6DFCD" stroke-width="1.6" fill="none" opacity=".5"><path d="M198 64v-54M160 98l-40 28" transform="translate(0 0)"></path></g>
+<path d="M148 200H252L240 254H160z" fill="url(#p1)"></path><rect x="142" y="190" width="116" height="16" rx="2" fill="#E9A47E"></rect>
+<rect width="400" height="300" filter="url(#g5)"></rect>
+</svg>

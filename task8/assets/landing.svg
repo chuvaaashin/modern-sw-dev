@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="1200" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Арочный проём с солнцем и вазой с веткой">
+<defs><linearGradient id="l1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E5A47"></stop><stop offset="1" stop-color="#17261F"></stop></linearGradient><filter id="g1"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3"></feTurbulence><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .09 0"></feColorMatrix></filter></defs>
+<rect width="400" height="300" fill="#E9E1D0"></rect>
+<path d="M112 262V128a88 88 0 0 1 176 0V262z" fill="#CDBF9F"></path>
+<path d="M120 262V130a80 80 0 0 1 160 0V262z" fill="url(#l1)"></path>
+<circle cx="200" cy="152" r="38" fill="#D4B87A"></circle>
+<circle cx="200" cy="152" r="52" fill="none" stroke="#D4B87A" stroke-opacity=".35"></circle>
+<path d="M120 238C160 214 236 212 280 236V262H120z" fill="#12201A"></path>
+<path d="M120 252C170 236 230 238 280 250V262H120z" fill="#1F3D31"></path>
+<rect y="262" width="400" height="38" fill="#C9BB99"></rect>
+<path d="M130 262H270L330 300H70z" fill="#F4ECD8" opacity=".75"></path>
+<ellipse cx="330" cy="272" rx="26" ry="5" fill="#8C7C5A" opacity=".45"></ellipse>
+<path d="M318 272c-8-14-8-34 0-48h24c8 14 8 34 0 48z" fill="#E4D6B7"></path>
+<path d="M330 224V150M330 196c-18-6-26-22-24-36 16 4 26 18 24 36zM330 176c18-6 26-20 24-34-16 4-26 16-24 34zM330 156c-8-12-6-26 2-34 8 10 8 24-2 34z" fill="#2E5A47" stroke="#2E5A47" stroke-width="2"></path>
+<path d="M60 262v-26h46v26z" fill="#8A6A35"></path><path d="M56 236h54v6H56z" fill="#A98550"></path>
+<rect width="400" height="300" filter="url(#g1)"></rect>
+</svg>

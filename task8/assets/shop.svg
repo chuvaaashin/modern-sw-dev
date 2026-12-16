@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="1200" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Полки с керамической посудой">
+<defs><linearGradient id="s1" x1="0" x2="1"><stop offset="0" stop-color="#E7B58E"></stop><stop offset="1" stop-color="#B2704A"></stop></linearGradient><linearGradient id="s2" x1="0" x2="1"><stop offset="0" stop-color="#B9C7B3"></stop><stop offset="1" stop-color="#6F8268"></stop></linearGradient><linearGradient id="s3" x1="0" x2="1"><stop offset="0" stop-color="#FBF7EC"></stop><stop offset="1" stop-color="#D3C8B0"></stop></linearGradient><filter id="g2"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="5"></feTurbulence><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .09 0"></feColorMatrix></filter></defs>
+<rect width="400" height="300" fill="#C7D0C1"></rect>
+<path d="M300 0H400V300H260z" fill="#D8DFD2" opacity=".6"></path>
+<rect x="0" y="140" width="400" height="9" fill="#8A6A35"></rect><rect x="0" y="149" width="400" height="5" fill="#5E4824" opacity=".5"></rect>
+<rect x="0" y="262" width="400" height="9" fill="#8A6A35"></rect><rect x="0" y="271" width="400" height="29" fill="#5E4824" opacity=".6"></rect>
+<g fill="#000" opacity=".12"><ellipse cx="70" cy="142" rx="40" ry="4"></ellipse><ellipse cx="190" cy="142" rx="46" ry="4"></ellipse><ellipse cx="320" cy="142" rx="40" ry="4"></ellipse></g>
+<path d="M52 140c-4-4-6-24 2-38h-8v-8h28v8h-8c8 14 6 34 2 38z" fill="url(#s1)" transform="translate(4 0)"></path>
+<path d="M86 140c-2-16 2-28 10-38l8 2c-4 12-4 24-2 36z" fill="url(#s2)" transform="translate(8 0)"></path>
+<path d="M150 140c-8-6-10-26 2-34h24c12 8 10 28 2 34z" fill="url(#s3)"></path>
+<ellipse cx="164" cy="106" rx="13" ry="3" fill="#C9BDA2"></ellipse>
+<path d="M196 140c-6-30 4-50 18-54v-6h12v6c14 4 24 24 18 54z" fill="url(#s2)"></path>
+<path d="M290 140l-4-34h60l-4 34z" fill="url(#s1)"></path><ellipse cx="316" cy="106" rx="30" ry="6" fill="#8E5C3F"></ellipse>
+<path d="M30 262c0-24 4-30 14-34h22c10 4 14 10 14 34z" fill="url(#s3)"></path><path d="M44 228c10-4 22-4 22 0" fill="none" stroke="#B9AB8D"></path>
+<path d="M104 262l-6-28h52l-6 28z" fill="url(#s2)"></path><path d="M108 234l-6-18h44l-6 18z" fill="url(#s1)"></path>
+<path d="M190 262c-12-8-14-40 4-56h8c18 16 16 48 4 56z" fill="url(#s1)"></path><path d="M236 206c20-4 22 30-2 28" fill="none" stroke="#B2704A" stroke-width="7"></path>
+<path d="M270 262c-6-28 0-44 10-56h14c10 12 16 28 10 56z" fill="url(#s3)"></path><path d="M312 262c-2-20 2-32 10-40h6c8 8 12 20 10 40z" fill="url(#s2)"></path><path d="M348 262c-2-14 2-22 8-28h10c6 6 10 14 8 28z" fill="url(#s1)"></path>
+<rect width="400" height="300" filter="url(#g2)"></rect>
+</svg>
