@@ -2,19 +2,20 @@ import type { ReactNode } from "react";
 
 type TButtonProps = {
   children?: ReactNode
+  className?: string
   isInherit?: boolean
   isForeground?: boolean
 }
 
 const Button = (props: TButtonProps) => {
-  const { children, isInherit, isForeground } = props;
+  const { children, className, isInherit, isForeground } = props;
   return (
     <button
       className={`
         ${isInherit ? 'bg-inherit' : 
         isForeground ? 'bg-(--foreground-light) font-semibold' : 
         'bg-(--dark-green) text-white font-semibold'}
-         p-3 rounded-sm text-sm min-w-36 hover:cursor-pointer active:scale-95`
+         p-3 rounded-sm text-sm min-w-36 hover:cursor-pointer active:scale-95 ${className}`
       }
     >
       {children}
