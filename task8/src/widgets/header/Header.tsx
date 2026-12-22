@@ -1,37 +1,59 @@
 import Button from "../../shared/button/Button.tsx";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import { useLocation, useNavigate } from "react-router";
 
 const Header = () => {
   const [open, setOpen] = useState(false);
+  const location = useLocation();
+  const navigate = useNavigate();
+  const navigation = [
+    { title: "Лендинги", path: "/lending" },
+    { title: "Интернет-магазины", path: "/shop" },
+    { title: "Корпоративные сайты", path: "/portal" },
+  ];
 
   return (
     <div className={`w-full flex flex-row ${open ? "items-start" : "items-center"} justify-between py-3 px-8`}>
-      <div className="flex flex-row gap-1 items-center">
+      <div className="flex flex-row gap-1 items-center justify-center w-min h-min">
         <img src="../../../assets/logo.svg" alt="logo" className="w-8 h-8"/>
-        <div className="flex flex-col">
+        <div className="flex flex-col hover:cursor-pointer" onClick={() => navigate("/")}>
           <span className="text-2xl">Каркас</span>
-          <span className="text-xs text-(--muted-light) font-medium">Разработка сайтов</span>
+          <span className="text-xs text-(--muted-light) font-medium w-max">Разработка сайтов</span>
         </div>
       </div>
 
-      <div className="hidden md:flex flex-row items-center gap-2 lg:gap-6">
-        <Button isInherit>Лендинги</Button>
-        <Button isInherit>Интернет-магазины</Button>
-        <Button isInherit>Корпоративные сайты</Button>
-      </div>
+      <nav className={`
+        flex gap-2
+        ${open
+            ? "flex-col md:hidden px-4 pb-4"
+            : "hidden md:flex md:flex-row lg:gap-6"
+          }
+      `}>
+        {navigation.map(item => (
+          <Button
+            key={item.path}
+            isInherit
+            className={location.pathname === item.path ? "underline underline-offset-2" : ""}
+            onClick={() => {
+              navigate(item.path);
+              setOpen(false);
+            }}
+          >
+            {item.title}
+          </Button>
+        ))}
 
-      {open && (
-        <nav className="md:hidden flex flex-col gap-2 px-4 pb-4">
-          <Button isInherit>Лендинги</Button>
-          <Button isInherit>Интернет-магазины</Button>
-          <Button isInherit>Корпоративные сайты</Button>
+        {open && (
           <Button className="sm:hidden">Оставить заявку</Button>
-        </nav>
-      )}
+        )}
+      </nav>
 
       <button
-        className={`md:hidden flex items-center gap-2 ${open && "pt-3"} hover:cursor-pointer active:scale-95`}
+        className={`
+          md:hidden flex items-center gap-2 ${open ? "pt-3" : "bg-(--dark-green) text-white p-2"} 
+          hover:cursor-pointer active:scale-95 
+        `}
         onClick={() => setOpen(!open)}
         aria-expanded={open}
       >
