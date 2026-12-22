@@ -15,7 +15,7 @@ const Workflow = (props: TWorkflowProps) => {
   return (
     <div className="p-8 flex flex-col gap-4">
       <span className="text-3xl">Что входит в работу</span>
-      <div className="flex flex-row w-full justify-between gap-2">
+      <div className="flex flex-col md:flex-row w-full justify-between gap-2">
         {steps.map(step => (
           <div
             className="flex flex-col border-t-2 border-(--muted-dark) gap-2 pt-3"

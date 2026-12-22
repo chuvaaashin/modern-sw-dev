@@ -2,9 +2,11 @@ import Button from "../../shared/button/Button.tsx";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { useLocation, useNavigate } from "react-router";
+import ContactModal from "../../features/contactModal/ContactModal.tsx";
 
 const Header = () => {
   const [open, setOpen] = useState(false);
+  const [openModal, setOpenModal] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
   const navigation = [
@@ -45,7 +47,12 @@ const Header = () => {
         ))}
 
         {open && (
-          <Button className="sm:hidden">Оставить заявку</Button>
+          <Button
+            onClick={() => setOpenModal(true)}
+            className="sm:hidden"
+          >
+            Оставить заявку
+          </Button>
         )}
       </nav>
 
@@ -60,7 +67,13 @@ const Header = () => {
         {open ? <X /> : <Menu />}
       </button>
 
-      <Button className="hidden md:flex">Оставить заявку</Button>
+      <Button
+        className="hidden md:flex"
+        onClick={() => setOpenModal(true)}
+      >
+        Оставить заявку
+      </Button>
+      {openModal && <ContactModal onClose={() => setOpenModal(false)} />}
     </div>
   )
 }

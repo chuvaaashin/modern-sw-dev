@@ -8,7 +8,7 @@ type countConcepts = 1 | 2 | 3;
 const ExampleConcepts = () => {
   const [slide, setSlide] = useState<countConcepts>(1);
   return (
-    <div className="flex flex-col justify-center w-full items-center p-8 gap-4 bg-(--background-dessert)">
+    <div className="flex flex-col justify-center w-full items-center p-8 gap-4 bg-(--background-dessert) select-none">
       <div className="flex flex-row justify-between w-full">
         <span className="text-2xl">Примеры концептов</span>
 
